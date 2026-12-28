@@ -10,8 +10,9 @@
   <a href="https://jair.nightly.mx"><b>🌕 Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://jair.nightly.mx/explore"><b>🛰️ Explore in 3D</b></a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/jair-ch%C3%A1vez-islas-a4283820a"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:chamaco_03@hotmail.es"><b>Email</b></a> &nbsp;·&nbsp;
-  <a href="https://jair.nightly.mx/Jair_Ch%C3%A1vez_Islas_CV.pdf"><b>CV</b></a>
+  <a href="mailto:jairci.dev@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+  <a href="https://jair.nightly.mx/Jair_Ch%C3%A1vez_Islas_CV.pdf"><b>CV</b></a> &nbsp;·&nbsp;
+  <a href="https://jair.nightly.mx/Jair_Ch%C3%A1vez_Islas_CV_ES.pdf"><b>CV en español</b></a>
 </p>
 
 Software and AI developer in Irapuato, Mexico, and partner at **[Nightly Software](https://nightlysoftware.com)**, a custom software studio. I build across backend, frontend, data, cloud and infrastructure, from government systems that run real legislative processes to products I ship with my brother and my best friends. My route into software wasn't linear, and I like it that way.
