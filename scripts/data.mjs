@@ -5,15 +5,16 @@
 export const profile = {
   login: "Jair0305",
   name: "Jair Chávez Islas",
-  eyebrow: "FULLSTACK DEVELOPER  ·  PARTNER @ NIGHTLYSOFTWARE",
-  subtitle: ["Backend, product & infrastructure along a", "non-linear, very human route."],
-  location: "Guanajuato, MX",
+  eyebrow: "SOFTWARE & AI DEVELOPER  ·  PARTNER @ NIGHTLY SOFTWARE",
+  subtitle: ["Backend, AI, product & infrastructure along a", "non-linear, very human route."],
+  location: "Irapuato, MX",
   portfolio: "jair.nightly.mx",
   // Rotating "now" log lines in the header.
   now: [
+    "running an LLM email classifier with human review",
     "shipping Cleanly — first paid product with my brother",
     "keeping Congreso GTO's e-voting system in orbit",
-    "growing NightlySoftware toward its next launch",
+    "growing Nightly Software toward its next launch",
   ],
 };
 

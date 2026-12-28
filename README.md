@@ -1,11 +1,12 @@
 <a href="https://jair.nightly.mx">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img alt="Jair Chávez Islas — Fullstack developer, partner at NightlySoftware" src="assets/header-light.svg" width="100%">
+    <img alt="Jair Chávez Islas, software and AI developer, partner at Nightly Software" src="assets/header-light.svg" width="100%">
   </picture>
 </a>
 
 <p align="center">
+  <a href="https://nightlysoftware.com"><b>Nightly Software</b></a> &nbsp;·&nbsp;
   <a href="https://jair.nightly.mx"><b>🌕 Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://jair.nightly.mx/explore"><b>🛰️ Explore in 3D</b></a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/jair-ch%C3%A1vez-islas-a4283820a"><b>LinkedIn</b></a> &nbsp;·&nbsp;
@@ -13,13 +14,17 @@
   <a href="https://jair.nightly.mx/Jair_Ch%C3%A1vez_Islas_CV.pdf"><b>CV</b></a>
 </p>
 
-Computer Systems Engineer and partner at **[NightlySoftware](https://nightly.mx)**. I build across backend, frontend, data, cloud and infrastructure, from government systems that run real legislative processes to products I ship with my brother and my best friends. My route into software wasn't linear, and I like it that way.
+Software and AI developer in Irapuato, Mexico, and partner at **[Nightly Software](https://nightlysoftware.com)**, a custom software studio. I build across backend, frontend, data, cloud and infrastructure, from government systems that run real legislative processes to products I ship with my brother and my best friends. My route into software wasn't linear, and I like it that way.
+
+With LLMs I've built an email classifier in Python that runs for internal use, where the program checks every answer and a person approves each proposal; an agent that reads scanned case files and cites the page; and MCP servers.
 
 <details>
 <summary>🇲🇽 <b>En español</b></summary>
 <br>
 
-Ingeniero en Sistemas Computacionales, desarrollador fullstack y socio en **NightlySoftware**. Trabajo con backend, frontend, bases de datos, cloud, DevOps e infraestructura; no como una lista perfecta, sino como una búsqueda constante hasta construir criterio propio. Hoy mantengo sistemas institucionales en el Congreso de Guanajuato, construyo producto con mi hermano y empujo a Nightly hacia su siguiente escala.
+Desarrollador de software e IA en Irapuato y socio en **[Nightly Software](https://nightlysoftware.com)**. Trabajo con backend, frontend, bases de datos, cloud, DevOps e infraestructura; no como una lista perfecta, sino como una búsqueda constante hasta construir criterio propio. Hoy mantengo sistemas institucionales en el Congreso de Guanajuato, construyo producto con mi hermano y empujo a Nightly hacia su siguiente escala.
+
+Con IA hice un clasificador de correo en Python, en operación para uso interno, donde el programa revisa cada respuesta y una persona aprueba cada propuesta; un agente que lee expedientes escaneados y cita la página; y servidores MCP.
 
 </details>
 
@@ -40,9 +45,11 @@ Every station is a real stage: influences, doubts, changes of direction, teams a
 |:-:|---|---|---|
 | 🟢 | **Cleanly** · 2026 → now | Operations platform for professional cleaning services: express quotes, client / cleaner / admin roles, photo evidence and payments. My first paid product with my brother. | Next.js · Convex · Clerk · Turborepo · Bun |
 | 🟣 | **E‑voting, Congreso GTO** · 2025 → now | Legislative voting system with biometrics and real-time results. In production since Nov 2025; I keep it in orbit. | .NET · SignalR · React · AWS Rekognition · Cognito · SQL Server |
-| 🟣 | **Verdict** · 2026 | Offline desktop app for auditing large legal case files, with local full-text search, PDF review and annotations. | Electron · Next.js · SQLite · React PDF · Zustand |
+| 🔵 | **Email classifier** · 2026 → now | LLM classifier for internal use. The program checks the model's answer against a fixed format and a person approves each proposal. 500+ automated tests. | Python · PostgreSQL · OpenAI · Docker |
+| 🟣 | **Verdict** · 2026 | Desktop app for auditing large legal case files: offline full-text search, PDF review and annotations, plus an agent that cites the page it read. | Electron · Next.js · SQLite · React PDF · Zustand |
 | 🟣 | **Command** · 2026 | Dev ticketing for institutional teams: intake, assignment, conversation and reports. | Backend · Chat · Reporting |
 | 🟢 | **Pixel Office** · 2026 | A Habbo-style pixel office that comes alive with real GitHub repository activity. | Bun · Hono · Go · Redis · Canvas |
+| 🟡 | **[Relevo](https://github.com/Jair0305/relevo)** · 2026 | Local lab that shows when an MCP server keeps two coding agents from overwriting each other's work. | TypeScript · MCP |
 | 🔵 | **Passify** · 2024 → paused | Digital wallet passes with multitenancy on PostgreSQL RLS, plans and payments. Ambitious, still open. | Spring Boot · PostgreSQL RLS · Next.js · tRPC · Stripe |
 | 🟡 | **Tramet** · 2024 | My first paid project: an admin platform with the backend built from scratch. | Spring Boot · Next.js · MySQL · Docker · Actions |
 | 🟡 | **Munchez** · 2023 | Cafeteria system (POS, kitchen, admin, reports) built with my best friend. | React · Spring Boot · MySQL · JWT · Flyway |
